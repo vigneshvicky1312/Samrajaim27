@@ -535,7 +535,7 @@ export default function CheckoutPage({
                 {/* Left Column: Event Selection + Details */}
                 <div className="space-y-8 lg:col-span-8">
                   {/* 1A: Multi-Event Selector */}
-                  <div className="rounded-[2px] border-2 border-brass-gold/80 bg-weathered-slate p-6 shadow-[6px_6px_0_#000000]">
+                  <div className="rounded-[2px] border-2 border-brass-gold/80 bg-weathered-slate p-4 shadow-[6px_6px_0_#000000] sm:p-6">
                     <div className="flex flex-wrap items-center justify-between gap-2 border-b-2 border-brass-gold/30 pb-3">
                       <div>
                         <h2 className="font-display text-2xl uppercase tracking-wide text-brass-gold">
@@ -618,7 +618,7 @@ export default function CheckoutPage({
                   </div>
 
                   {/* 1B: Participant / Team Lead Details */}
-                  <div className="rounded-[2px] border-2 border-brass-gold/80 bg-weathered-slate p-6 shadow-[6px_6px_0_#000000]">
+                  <div className="rounded-[2px] border-2 border-brass-gold/80 bg-weathered-slate p-4 shadow-[6px_6px_0_#000000] sm:p-6">
                     <h2 className="border-b-2 border-brass-gold/30 pb-3 font-display text-2xl uppercase tracking-wide text-brass-gold">
                       2. Fighter / Team Lead Details
                     </h2>
@@ -1355,7 +1355,7 @@ export default function CheckoutPage({
                 </div>
 
                 {/* Printable Perforated Arena Ticket */}
-                <div className="relative rounded-[2px] border-2 border-brass-gold bg-parchment text-ring-charcoal shadow-[10px_10px_0_rgba(0,0,0,0.85)]">
+                <div className="relative overflow-hidden rounded-[2px] border-2 border-brass-gold bg-parchment text-ring-charcoal shadow-[6px_6px_0_rgba(0,0,0,0.85)] sm:shadow-[10px_10px_0_rgba(0,0,0,0.85)]">
                   {/* Top Header */}
                   <div className="flex flex-wrap items-center justify-between gap-3 border-b-2 border-ring-charcoal bg-sarpatta-crimson px-6 py-4 text-parchment">
                     <div>

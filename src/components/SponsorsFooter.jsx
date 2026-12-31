@@ -71,11 +71,11 @@ export default function SponsorsFooter({ onOpenAdmin }) {
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[2px] border-2 border-brass-gold bg-sarpatta-crimson text-parchment">
                     <Icon className="h-5 w-5" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <span className="block font-sub text-[10px] font-bold uppercase tracking-[0.22em] text-brass-gold">
                       {person.role}
                     </span>
-                    <h3 className="mt-1 font-display text-xl uppercase leading-tight tracking-wide text-parchment">
+                    <h3 className="mt-1 break-words font-display text-xl uppercase leading-tight tracking-wide text-parchment">
                       {person.name}
                     </h3>
                     <p className="mt-1 font-sub text-xs font-semibold uppercase tracking-wider text-chalk-muted">
@@ -95,11 +95,11 @@ export default function SponsorsFooter({ onOpenAdmin }) {
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[2px] border-2 border-brass-gold bg-ring-charcoal text-brass-gold">
                   <MapPin className="h-5 w-5" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <span className="block font-sub text-[10px] font-bold uppercase tracking-[0.22em] text-brass-gold">
                     {VENUE_INFO.officialVenue.label}
                   </span>
-                  <h3 className="mt-1 font-display text-2xl uppercase leading-tight tracking-wide text-parchment">
+                  <h3 className="mt-1 break-words font-display text-2xl uppercase leading-tight tracking-wide text-parchment">
                     {VENUE_INFO.officialVenue.name}
                   </h3>
                   <p className="mt-1.5 font-body text-sm text-parchment/85">
@@ -210,7 +210,7 @@ export default function SponsorsFooter({ onOpenAdmin }) {
                 <Mail className="h-4 w-4 shrink-0 text-brass-gold" />
                 <a
                   href={`mailto:${FEST_CONFIG.email}`}
-                  className="hover:text-brass-gold"
+                  className="break-all hover:text-brass-gold"
                 >
                   {FEST_CONFIG.email}
                 </a>

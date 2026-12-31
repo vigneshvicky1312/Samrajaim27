@@ -98,7 +98,7 @@ export default function App() {
 
   if (activeView === 'checkout') {
     return (
-      <div className="relative min-h-screen bg-ring-charcoal text-parchment">
+      <div className="relative min-h-screen overflow-x-clip bg-ring-charcoal text-parchment">
         <FilmGrain />
         <CheckoutPage
           initialEventTitle={selectedRegisterEvent}
@@ -112,7 +112,7 @@ export default function App() {
 
   if (activeView === 'find-pass') {
     return (
-      <div className="relative min-h-screen bg-ring-charcoal text-parchment">
+      <div className="relative min-h-screen overflow-x-clip bg-ring-charcoal text-parchment">
         <FilmGrain />
         <FindPassPage
           initialPhone={findPassPhone}
@@ -125,7 +125,7 @@ export default function App() {
 
   if (activeView === 'admin') {
     return (
-      <div className="relative min-h-screen bg-ring-charcoal text-parchment">
+      <div className="relative min-h-screen overflow-x-clip bg-ring-charcoal text-parchment">
         <FilmGrain />
         <AdminPage onBackHome={handleBackHome} />
       </div>
@@ -133,7 +133,7 @@ export default function App() {
   }
 
   return (
-    <div className="relative min-h-screen bg-ring-charcoal text-parchment">
+    <div className="relative min-h-screen overflow-x-clip bg-ring-charcoal text-parchment">
       <Preloader visible={showPreloader} onSkip={() => setShowPreloader(false)} />
       <FilmGrain />
 

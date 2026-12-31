@@ -21,7 +21,7 @@ export default function Hero() {
     <section
       ref={sectionRef}
       id="top"
-      className="relative flex min-h-[calc(100vh-72px)] flex-col justify-between overflow-hidden bg-ring-charcoal"
+      className="relative flex min-h-[calc(100svh-72px)] flex-col justify-between overflow-hidden bg-ring-charcoal"
     >
       {/* Full-Bleed Atmospheric Crest Canvas — NO BOX, NO BORDER */}
       <motion.div

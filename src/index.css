@@ -7,10 +7,12 @@
     background-color: #141210;
     color: #efe5d1;
     scroll-padding-top: 72px;
+    overflow-x: clip;
   }
 
   body {
-    overflow-x: hidden;
+    overflow-x: clip;
+    max-width: 100%;
   }
 }
 
